@@ -1,8 +1,5 @@
 # Sessiz Direnç: Zihinsel Egemenlik ve Stoacı Felsefe Manifestosu 🏛️
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Banner](assets/banner.png)
 
 > *"Kendine tahammül edemeyen bir zihin, dünyadaki hiçbir sığınağa sığamaz. Gerçek özgürlük, insanın kendi içindeki o aşılamaz kaleyi inşa etmesiyle başlar."* — **Seneca**
